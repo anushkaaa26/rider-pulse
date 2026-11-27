@@ -2,6 +2,11 @@
 
 RiderPulse is a voice-first helmet co-pilot designed for Indian last-mile delivery riders (Zepto, Blinkit, Swiggy) operating under 10-minute delivery timers. It enables hands-free navigation to unmapped apartment gates, digital security gate passes, voice-triggered customer calling, COD exact-change verification, and penalty-safe blockage logging in Hinglish and Indian English—with zero external paid API keys required.
 
+## Live Demo
+
+- **Frontend (Vercel):** https://rider-pulse.vercel.app/
+- **Source Repository:** https://github.com/anushkaaa26/rider-pulse
+
 ## Core Capabilities
 
 - **4-Stage Voice-Led Delivery Flow:**
